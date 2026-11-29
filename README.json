@@ -133,7 +133,7 @@
                 "open_issues": 3,
                 "owner": "hubblestack",
                 "repo": "hubble",
-                "stars": 387,
+                "stars": 386,
                 "topics": [
                   "audit",
                   "hubble",
@@ -237,7 +237,7 @@
                 "open_issues": 269,
                 "owner": "PyCQA",
                 "repo": "bandit",
-                "stars": 8407,
+                "stars": 8409,
                 "topics": [
                   "bandit",
                   "linter",
@@ -352,7 +352,7 @@
                 "open_issues": 14,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39068,
+                "stars": 39078,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -457,7 +457,7 @@
                 "open_issues": 26,
                 "owner": "wemake-services",
                 "repo": "wemake-django-template",
-                "stars": 2280,
+                "stars": 2279,
                 "topics": [
                   "caddy",
                   "cookiecutter",
@@ -496,7 +496,7 @@
                 "open_issues": 1,
                 "owner": "stamparm",
                 "repo": "DSVW",
-                "stars": 886,
+                "stars": 887,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:48:11.364Z"
@@ -574,7 +574,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:39:21.682Z",
+    "last_updated": "2026-11-29T15:40:17.351Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Python Security resources 🕶🐍🔐",
