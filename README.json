@@ -237,7 +237,7 @@
                 "open_issues": 269,
                 "owner": "PyCQA",
                 "repo": "bandit",
-                "stars": 8413,
+                "stars": 8416,
                 "topics": [
                   "bandit",
                   "linter",
@@ -352,7 +352,7 @@
                 "open_issues": 14,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39092,
+                "stars": 39102,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -453,8 +453,8 @@
                 "id": 103513062,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T16:56:17Z",
-                "open_issues": 27,
+                "last_commit": "2026-12-01T08:06:30Z",
+                "open_issues": 26,
                 "owner": "wemake-services",
                 "repo": "wemake-django-template",
                 "stars": 2279,
@@ -574,7 +574,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:26:55.909Z",
+    "last_updated": "2026-12-02T02:55:49.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Python Security resources 🕶🐍🔐",
@@ -586,7 +586,7 @@
       "open_issues": 27,
       "owner": "guardrailsio",
       "repo": "awesome-python-security",
-      "stars": 966,
+      "stars": 967,
       "topics": [
         "awesome",
         "awesome-list",
