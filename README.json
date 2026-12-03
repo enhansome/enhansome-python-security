@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "miguelgrinberg",
                 "repo": "Flask-HTTPAuth",
-                "stars": 1290,
+                "stars": 1291,
                 "topics": [
                   "authentication",
                   "flask",
@@ -234,10 +234,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T14:22:30Z",
-                "open_issues": 269,
+                "open_issues": 270,
                 "owner": "PyCQA",
                 "repo": "bandit",
-                "stars": 8416,
+                "stars": 8415,
                 "topics": [
                   "bandit",
                   "linter",
@@ -348,11 +348,11 @@
                 "id": 4793392,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T12:31:57Z",
+                "last_commit": "2026-12-02T22:40:42Z",
                 "open_issues": 14,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39102,
+                "stars": 39124,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -424,7 +424,7 @@
                 "open_issues": 66,
                 "owner": "pyca",
                 "repo": "pynacl",
-                "stars": 1214,
+                "stars": 1215,
                 "topics": [
                   "cryptography",
                   "libsodium",
@@ -574,7 +574,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T02:55:49.877Z",
+    "last_updated": "2026-12-03T07:43:28.044Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Python Security resources 🕶🐍🔐",
@@ -583,7 +583,7 @@
       "language": null,
       "license": null,
       "last_commit": "2023-08-24T08:54:42Z",
-      "open_issues": 27,
+      "open_issues": 28,
       "owner": "guardrailsio",
       "repo": "awesome-python-security",
       "stars": 967,
